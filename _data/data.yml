@@ -13,6 +13,7 @@ sidebar:
   # Sidebar links
   email: hey@rokas.cloud
   website: rokas.cloud
+  blog: blog.rokas.cloud
   linkedin: os-osvaldas-r-8100a048
   github: rokas0
   gitlab:
@@ -120,8 +121,14 @@ experiences:
 certifications:
   title: Certifications
   assignments:
+    - title: AWS Certified Solutions Architect - Professional
+      link: https://www.credly.com/badges/3af8e6ae-d68c-4db4-9b57-00acca51394a/public_url
+      tagline: November 2026 (first certified January 2021)
+    - title: AWS Certified Security - Specialty
+      link: https://www.credly.com/badges/b0b8918c-81fb-45f9-a6c7-5d569e8bb6dc/public_url
+      tagline: October 2026 (first certified February 2020)
     - title: AWS Certified AI Practitioner
-      link: http://aws.amazon.com/verification
+      link: https://www.credly.com/badges/a69eb62e-aec4-4871-b397-1274d49497e4/public_url
       tagline: January 2026
     - title: CKA - Certified Kubernetes Administrator
       link: https://www.cncf.io/training/certification/cka/
@@ -129,12 +136,6 @@ certifications:
     - title: CISSP - Certified Information Systems Security Professional
       link: https://www.isc2.org/
       tagline: January 2022
-    - title: AWS Certified Solutions Architect - Professional
-      link: http://aws.amazon.com/verification
-      tagline: January 2021
-    - title: AWS Certified Security - Specialty
-      link: http://aws.amazon.com/verification
-      tagline: February 2020
     - title: AWS Certified Solutions Architect - Associate (9PPYQKD1N111QK53)
       link: http://aws.amazon.com/verification
       tagline: July 2019
